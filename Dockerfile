@@ -1,5 +1,5 @@
 FROM centos:7
-LABEL maintainer="bimsol4real@gmail.com"
+LABEL maintainer="bimsol4real+1@gmail.com"
 
 # Update CentOS repository to use the Vault
 RUN sed -i 's|^mirrorlist=|#mirrorlist=|g' /etc/yum.repos.d/CentOS-*.repo && \
